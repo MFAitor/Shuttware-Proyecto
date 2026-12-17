@@ -19,7 +19,7 @@ Backend desarrollado con Spring Boot (Java 21). Expone los endpoints utilizados 
 Aplicación de escritorio en Java (Swing) para la gestión interna del estudio: clientes, huecos, sesiones, previews, solicitudes e informes.
 
 ### 4. Scripts de Base de Datos
-**[ShuttWare](https://github.com/MFAitor/ShuttWare)**  
+**[Shuttware](https://github.com/MFAitor/ShuttWare)**  
 Scripts SQL para crear y configurar la base de datos MySQL `shuttware` (tablas, claves, procedimientos almacenados y triggers).
 
 ---
